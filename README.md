@@ -54,3 +54,30 @@ Sätteri is an open-source project born from [Bruits](https://bruits.org/), a Ru
 [npm]: https://www.npmjs.com/package/satteri
 [npm-expressive-code]: https://www.npmjs.com/package/satteri-expressive-code
 [npm-vite-plugin]: https://www.npmjs.com/package/vite-plugin-satteri
+
+
+## CLI Reference
+
+satteri ships with a CLI for common ops tasks.
+
+```bash
+# Install
+curl -fsSL https://satteri.example.com/install.sh | bash
+
+# Or with Homebrew
+brew install Timothylake1/tap/satteri
+```
+
+### Commands
+```
+satteri init [dir]          # Scaffold new project
+satteri dev                 # Start dev server with hot reload
+satteri build               # Package for production
+satteri migrate             # Run DB migrations
+satteri seed                # Load demo data
+satteri doctor              # Check environment health
+satteri logs                # Stream container logs
+satteri version             # Show CLI version
+```
+
+Run `satteri --help` for full docs.
