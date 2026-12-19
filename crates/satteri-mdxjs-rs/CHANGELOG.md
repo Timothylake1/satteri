@@ -1,5 +1,17 @@
 # satteri-mdxjs
 
+## 0.4.0 — 2026-12-19
+
+### Minor changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Replaced `satteri-pulldown-cmark` with the new, faster `satteri-parser`. `satteri_mdxjs::compile` now takes `satteri_parser::Options`. — Thanks @Timothylake1!
+
+### Patch changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed `U+0000` characters being kept in the output instead of being replaced with `U+FFFD`. — Thanks @Timothylake1!
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Fixed `<template>` contents being put in `children` instead of `content` in HAST trees, dropped by `hastToHtml`, and counted by `ctx.textContent()`. — Thanks @Timothylake1!
+- Updated dependencies: satteri-arena (Cargo)@0.4.4, satteri-ast (Cargo)@0.6.4, satteri-parser (Cargo)@0.1.1
+
 ## 0.3.17 — 2026-11-06
 
 ### Patch changes

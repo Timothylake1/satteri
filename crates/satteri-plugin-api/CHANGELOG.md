@@ -1,5 +1,13 @@
 # satteri-plugin-api
 
+## 0.6.4 — 2026-12-19
+
+### Patch changes
+
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Fixed `ctx.setField` on `properties`, `attributes` or `align` discarding other edits made to the same node in the same plugin pass. — Thanks @Timothylake1!
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Fixed `<template>` contents being put in `children` instead of `content` in HAST trees, dropped by `hastToHtml`, and counted by `ctx.textContent()`. — Thanks @Timothylake1!
+- Updated dependencies: satteri-arena (Cargo)@0.4.4, satteri-ast (Cargo)@0.6.4
+
 ## 0.6.3 — 2026-11-06
 
 ### Patch changes

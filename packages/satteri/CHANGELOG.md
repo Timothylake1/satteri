@@ -1,5 +1,32 @@
 # satteri
 
+## 0.12.0 — 2026-12-19
+
+### Minor changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Made `markdownToHtml` up to 2.4x faster and `markdownToMdast` and `mdxToJs` up to 1.4x faster, and fixed several parsing bugs, including crashes on some wikilink and heading attribute inputs. — Thanks @Timothylake1!
+
+### Patch changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed container directives closing on a line such as `::: card`; a closing fence can now only be followed by whitespace, so that line stays content. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed a crash on deeply nested directive labels and very slow parsing of many unclosed directive labels or attributes. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed very slow parsing of long URLs full of punctuation and of long words full of underscores. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed links and images that contain a wikilink or an `![[embed]]` losing their text or not forming, with `wikilinks` enabled. — Thanks @Timothylake1!
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Fixed `ctx.setField` on `properties`, `attributes` or `align` discarding other edits made to the same node in the same plugin pass. — Thanks @Timothylake1!
+- [a35c7fd](https://github.com/Timothylake1/satteri/commit/a35c7fd0656158b196ad4e0758671bf5cbdc42e4) Added `warnings` plugin option to allow opting out of warnings about dropped transforms. — Thanks @Timothylake1!
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Added `ctx.setField(node, "content", root)` to replace a `<template>` element's content in HAST plugins. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed how directive labels and attributes are read: invalid blocks such as `{=}` now stay text, attribute values decode character references, and a text directive's label or attributes can span lines. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed text directives right after an escaped colon (`\::name`) staying text, and the positions of leaf directives with trailing spaces and of container directives left open at the end of the document. — Thanks @Timothylake1!
+- [f238521](https://github.com/Timothylake1/satteri/commit/f238521c29149ca0a0fa6a05d0f532de94e5b458) Added a `breaks` feature that turns line endings inside paragraphs and headings into hard breaks (`<br>`). — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed footnote reference labels keeping backslash escapes and character references instead of the text they stand for. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Made computing line and column positions faster, and fixed lines after one that starts with a vertical tab being numbered one too high. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed a crash on an MDX `import` or `export` line that ends in a backslash. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed text such as `*_*a` and `**_**a` becoming emphasis: a `*` or `_` next to a `*` run now counts as punctuation. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed `U+0000` characters being kept in the output instead of being replaced with `U+FFFD`. — Thanks @Timothylake1!
+- [0a2dcc7](https://github.com/Timothylake1/satteri/commit/0a2dcc7f0fa4d679db9083260cc5156efab7e10b) Fixed `<template>` contents being put in `children` instead of `content` in HAST trees, dropped by `hastToHtml`, and counted by `ctx.textContent()`. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed `![^1]` staying text instead of becoming `!` and a footnote reference, and `[^a b]` not linking to a `[^a b]:` definition. — Thanks @Timothylake1!
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed `{...}` attributes not applying when `smartPunctuation` or `directive` is enabled, as in `![x](a.png){style="float:left"}`. — Thanks @Timothylake1!
+
 ## 0.11.7 — 2026-11-06
 
 ### Patch changes
