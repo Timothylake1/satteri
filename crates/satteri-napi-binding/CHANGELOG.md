@@ -1,5 +1,15 @@
 # satteri-napi
 
+## 0.6.0 — 2026-12-20
+
+### Minor changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Made `markdownToHtml` up to 2.4x faster and `markdownToMdast` and `mdxToJs` up to 1.4x faster, and fixed several parsing bugs, including crashes on some wikilink and heading attribute inputs. — Thanks @Timothylake1!
+
+### Patch changes
+
+- Updated dependencies: satteri-arena (Cargo)@0.4.4, satteri-ast (Cargo)@0.6.4, satteri-mdxjs (Cargo)@0.4.0, satteri-parser (Cargo)@0.1.1, satteri-plugin-api (Cargo)@0.6.4
+
 ## 0.5.8 — 2026-11-06
 
 ### Patch changes

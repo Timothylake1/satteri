@@ -1,5 +1,16 @@
 # satteri
 
+## 0.3.0 — 2026-12-20
+
+### Minor changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Replaced `satteri-pulldown-cmark` with the new, faster `satteri-parser`. `satteri_mdxjs::compile` now takes `satteri_parser::Options`. — Thanks @Timothylake1!
+
+### Patch changes
+
+- [3785950](https://github.com/Timothylake1/satteri/commit/3785950fdc5aa6b5dc95176b608a7f17d9508a00) Fixed `U+0000` characters being kept in the output instead of being replaced with `U+FFFD`. — Thanks @Timothylake1!
+- Updated dependencies: satteri-ast (Cargo)@0.6.4, satteri-mdxjs (Cargo)@0.4.0, satteri-parser (Cargo)@0.1.1
+
 ## 0.2.17 — 2026-11-06
 
 ### Patch changes
